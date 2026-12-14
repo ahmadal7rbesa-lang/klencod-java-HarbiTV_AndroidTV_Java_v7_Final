@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Harbi TV</string>
+    <string name="watch_now">▶  شاهد الآن</string>
+    <string name="add_library">+ إضافة للمكتبة</string>
+    <string name="remove_library">✓ في مكتبتي</string>
+</resources>

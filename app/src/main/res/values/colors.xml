@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_bg">#0A0F1D</color>
+    <color name="navy_sidebar">#0E1528</color>
+    <color name="navy_card">#151E36</color>
+    <color name="gold_accent">#F5B942</color>
+    <color name="cyan_accent">#00E5FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#A0AEC0</color>
+</resources>

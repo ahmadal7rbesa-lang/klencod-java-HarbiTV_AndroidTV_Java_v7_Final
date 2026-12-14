@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/navy_bg"
+    android:layoutDirection="rtl"
+    android:orientation="horizontal">
+
+    <!-- Collapsible Sidebar -->
+    <LinearLayout
+        android:id="@+id/sidebar_container"
+        android:layout_width="205dp"
+        android:layout_height="match_parent"
+        android:background="@color/navy_sidebar"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp">
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:src="@mipmap/ic_launcher" />
+
+            <TextView
+                android:id="@+id/txt_brand_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="Harbi TV"
+                android:textColor="@color/gold_accent"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/nav_search"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_search"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="البحث"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_home"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_home"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="الرئيسية"
+            android:textColor="@color/gold_accent"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/nav_movies"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_movies"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="الأفلام"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_series"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_series"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="المسلسلات"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_anime"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_anime"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="أنمي"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_library"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_library"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="مكتبتي"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_phone"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_phone"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="ربط الهاتف"
+            android:textColor="@color/cyan_accent"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/nav_settings"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/nav_item_selector"
+            android:drawableStart="@drawable/ic_nav_settings"
+            android:drawablePadding="12dp"
+            android:gravity="start|center_vertical"
+            android:paddingHorizontal="10dp"
+            android:singleLine="true"
+            android:text="الإعدادات"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/txt_phone_ip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#151E36"
+            android:gravity="center"
+            android:padding="6dp"
+            android:text="http://192.168.1.X:8080"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Main Content Area -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="12dp">
+
+            <!-- Top Status Bar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="end|center_vertical"
+                android:orientation="horizontal">
+
+                <TextClock
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:format12Hour="hh:mm a"
+                    android:format24Hour="HH:mm"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:text="|"
+                    android:textColor="#44FFFFFF" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginEnd="6dp"
+                    android:src="@drawable/ic_wifi" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="متصل بالشبكة"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Search Bar -->
+            <LinearLayout
+                android:id="@+id/search_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <EditText
+                    android:id="@+id/edt_search"
+                    android:layout_width="0dp"
+                    android:layout_height="46dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/poster_focus_border"
+                    android:hint="اكتب اسم الفيلم أو المسلسل أو أرسله من هاتفك..."
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:paddingHorizontal="16dp"
+                    android:textColor="@color/text_primary"
+                    android:textColorHint="@color/text_secondary" />
+
+                <Button
+                    android:id="@+id/btn_do_search"
+                    android:layout_width="110dp"
+                    android:layout_height="46dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/btn_gold_selector"
+                    android:text="بحث"
+                    android:textColor="@color/navy_bg"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Hero Spotlight Banner -->
+            <FrameLayout
+                android:id="@+id/hero_container"
+                android:layout_width="match_parent"
+                android:layout_height="220dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/poster_focus_border">
+
+                <ImageView
+                    android:id="@+id/img_hero_backdrop"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/hero_gradient_overlay" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="bottom"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <TextView
+                        android:id="@+id/txt_hero_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Harbi TV - أحدث الإصدارات"
+                        android:textColor="@color/text_primary"
+                        android:textSize="24sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_meta"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="★ 8.8  |  2026  |  4K HDR"
+                        android:textColor="@color/gold_accent"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_hero_overview"
+                        android:layout_width="500dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:ellipsize="end"
+                        android:maxLines="2"
+                        android:text="أحدث الأفلام والمسلسلات والأنمي مرتبة من الأحدث للأقدم."
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btn_hero_watch"
+                            android:layout_width="145dp"
+                            android:layout_height="38dp"
+                            android:background="@drawable/btn_gold_selector"
+                            android:text="▶  شاهد الآن"
+                            android:textColor="@color/navy_bg"
+                            android:textStyle="bold" />
+
+                        <Button
+                            android:id="@+id/btn_hero_library"
+                            android:layout_width="165dp"
+                            android:layout_height="38dp"
+                            android:layout_marginStart="12dp"
+                            android:background="@drawable/btn_secondary_selector"
+                            android:text="+ إضافة للمكتبة"
+                            android:textColor="@color/text_primary" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- ROW 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_row1_title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="أفلام حديثة (2025 - 2026)"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btn_show_all_row1"
+                    android:layout_width="125dp"
+                    android:layout_height="34dp"
+                    android:background="@drawable/btn_secondary_selector"
+                    android:text="إظهار الكل  ⊞"
+                    android:textColor="@color/gold_accent"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_row1"
+                android:layout_width="match_parent"
+                android:layout_height="275dp"
+                android:layoutDirection="rtl"
+                android:layout_marginBottom="14dp" />
+
+            <!-- ROW 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_row2_title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="مسلسلات حديثة (2025 - 2026)"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btn_show_all_row2"
+                    android:layout_width="125dp"
+                    android:layout_height="34dp"
+                    android:background="@drawable/btn_secondary_selector"
+                    android:text="إظهار الكل  ⊞"
+                    android:textColor="@color/gold_accent"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_row2"
+                android:layout_width="match_parent"
+                android:layout_height="275dp"
+                android:layoutDirection="rtl"
+                android:layout_marginBottom="14dp" />
+
+            <!-- ROW 3 -->
+            <LinearLayout
+                android:id="@+id/header_row3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txt_row3_title"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="أنمي حديث (2025 - 2026)"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btn_show_all_row3"
+                    android:layout_width="125dp"
+                    android:layout_height="34dp"
+                    android:background="@drawable/btn_secondary_selector"
+                    android:text="إظهار الكل  ⊞"
+                    android:textColor="@color/gold_accent"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recycler_row3"
+                android:layout_width="match_parent"
+                android:layout_height="275dp"
+                android:layoutDirection="rtl"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

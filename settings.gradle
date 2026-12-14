@@ -1,0 +1,2 @@
+rootProject.name = "HarbiTV"
+include ':app'
